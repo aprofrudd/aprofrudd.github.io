@@ -189,6 +189,18 @@
       "url": "https://doi.org/10.7190/jostle.v1i1.629"
     },
     {
+      "name": "D2.P14 Effect of increasing between-point rest length on thermoregulation during tennis-specific treadmill exercise in hot humid conditions",
+      "publisher": "Journal of Sports Sciences (conference abstract)",
+      "releaseDate": "2026-05",
+      "url": "https://doi.org/10.1080/02640414.2026.2670196"
+    },
+    {
+      "name": "D2.P28 Using vignette to analyse perceptions and interpretation of language and terminology in tennis game styles, movement and physical characteristic",
+      "publisher": "Journal of Sports Sciences (conference abstract)",
+      "releaseDate": "2026-05",
+      "url": "https://doi.org/10.1080/02640414.2026.2670210"
+    },
+    {
       "name": "Effects of a 5-Day Back Squat Overreaching Protocol on Strength Performance, Perceived Recovery and Wellness Responses: A Pilot Trial",
       "publisher": "Journal of Functional Morphology and Kinesiology",
       "releaseDate": "2025-01-01",
@@ -428,6 +440,6 @@
   "meta": {
     "canonical": "https://alanruddock.com/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-11-01"
+    "lastModified": "2026-12-01"
   }
 }
